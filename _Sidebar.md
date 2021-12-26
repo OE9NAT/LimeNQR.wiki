@@ -1,5 +1,18 @@
 # short Introduction
 
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
+* [File handler] [set-Filehandler]
+
+[home]: https://github.com/myproject/wiki/Home
+[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[usermanual]: https://github.com/myproject/wiki/User-manual
+
+[set-Filehandler]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
+
+
+
 ## start
 - Pull repo to local PC
 - open cmd
