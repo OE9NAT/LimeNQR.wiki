@@ -6,10 +6,9 @@
 * [File handler] [set-Filehandler]
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
 
-[set-Filehandler]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
+
+[set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
 
 
 
@@ -19,7 +18,7 @@
 - run start.py 
 - GUI sgould start
 
-## set File handling
+## [set File handling]
 - set experiment data
 - add Comment
 - "save and coase
