@@ -24,7 +24,7 @@
 - add Comment
 - "save and coase
 
-## set Sequenz
+## [set Sequenz]
 - select type of Sequenz
 - save parameter
 
