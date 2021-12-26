@@ -7,12 +7,13 @@
 
 [home]: https://github.com/myproject/wiki/Home
 
-
+[start]: https://github.com/OE9NAT/bacharbeit/wiki/Home
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
+[set Sequenz]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequentz
 
 
 
-## start
+## [start]
 - Pull repo to local PC
 - open cmd
 - run start.py 
