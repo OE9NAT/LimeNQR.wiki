@@ -1,7 +1,8 @@
-Welcome to the bacharbeit wiki!
+# Welcome to the bacharbeit wiki!
 
 Get startet to run the Magnetic Resonance Imaging - Contrast Agent Analyse Controller
 
+## Start guide
 To start gui run start.py file.
 
 This Program will first chek the right version of python. It will also chek if all necessary imports and modulse are available.
