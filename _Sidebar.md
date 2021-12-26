@@ -1,8 +1,8 @@
 # short Introduction
 
 ## start
-- Pull repo to local PC
-- open cmd
+-[ ] Pull repo to local PC
+-[ ] open cmd
 - run start.py 
 - GUI sgould start
 
