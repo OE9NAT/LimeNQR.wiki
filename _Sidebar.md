@@ -1,4 +1,4 @@
-# short Introduction
+# Introduction
 
 * [Home][home]
 * [Technical documentation][techdocs]
