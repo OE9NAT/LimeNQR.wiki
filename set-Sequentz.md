@@ -5,6 +5,9 @@ generate with GUI and save Parameter to file
 *In the sequenz window the parameters of the puls an the boundarys need to be filled in as the intendes Sequenz wanted
 * With the butten [ Save ] the parameters will be saved to clipboard .cfg file for preperations to [ RUN ] the sequenz.
 
+flowchart TD
+    Start --> Stop
+
 ## call sequenz window
 In the folder Program the module "sequen.py" contains all nessesery classes and function needet to generate the sequenz file. The desine is by initializing the class sequenz all defalt parameters are set. By calling the windowfunktion  from the main window by selecting the squenz, the number of pulses can be selected.
 ![Sequenz window for an FID sequenz](https://raw.githubusercontent.com/OE9NAT/bacharbeit/seq2class/images/win_seq_fid.JPG)
