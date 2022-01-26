@@ -1,6 +1,8 @@
 # Welcome to the bacharbeit wiki!
 
 Get startet to run the Magnetic Resonance Imaging - Contrast Agent Analyse Controller
+Overview of the Strukture of the Program.
+![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Untitled%20Diagram.drawio.png)
 
 ## Start guide
 To start gui run start.py file.
