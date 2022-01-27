@@ -7,9 +7,9 @@ The Experiment Filehandler Window is used to set the Strukture of the Experiment
 ## Selected Parameters
 In the first Frame an Info of the set Experiment Filestruktur is presented. It will automatically update when a new Experiment cycle is initialized.
 
-_1. List item__  
-__1.1 List item
-_2. List item
+1\. List item__  
+1.1\. List item
+2\. List item
 
 ## Comment for Experiment
 
