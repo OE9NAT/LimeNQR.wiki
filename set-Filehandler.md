@@ -4,7 +4,12 @@ The Experiment Filehandler Window is used to set the Strukture of the Experiment
 
 ![Window Filehandler](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Filehandler.JPG)
 
-## Selected Parameterss
+## Selected Parameters
+In the first Frame an Info of the set Experiment Filestruktur is presented. It will automatically update when a new Experiment cycle is initialized.
+
+_1. List item__  
+__1.1 List item
+_2. List item
 
 ## Comment for Experiment
 
