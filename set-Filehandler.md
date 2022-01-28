@@ -31,8 +31,11 @@ On the buttenpress _load pre_existing setting_ a file selecter will be opend. Wi
 
 
 ## new Experiment-Parameters
-This last frame of this window is used to set up a new Experiment. It is able to recognise of for example a  
+This last frame of this window is used to set up a new Experiment. It is able to recognise if a file leavel olready exists. On _set Parameters_ the new settings will be loaded from the entery and saved to later. 
 
 ## save&close window
+On the butten press the comments will be saved to the Folder. For reading and editing a standart _.txt_ reader can be used on the PC. It is not inteded to be able to that in this software. Additional before saving the comments it is checked for a minimum number of character and prompted with a popup.
+
 
 ## close window
+On the butten press _close window_ nothing will be saved or set. The Experiment Filehandler window will be closed.
