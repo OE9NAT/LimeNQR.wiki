@@ -20,9 +20,9 @@
 - GUI sgould start
 
 ## [set File handling]
-- set experiment data
-- add Comment
-- "save and coase
+- set experiment filestrukture
+- add comments to the Experiment and Data
+- "save and cloase"
 
 ## [set Sequenz]
 - select type of Sequenz
