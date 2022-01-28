@@ -13,11 +13,11 @@ As a base setting all files will be generated in the relative Programfolder stru
 >    Example: TuGraz, Projekt MR, ... \
 >    In this level of file it is intended to name the projekt to what the Samples will be referenced.\
 >> 1.1\. List item\
->> Example: Bismut, Gadolinium , Manganese  ...
->> In this level of file it is intended to name the material what is got tested.
->>> 1.1.1\. List item
->>> Example: FID, SPin-Echo, Composit, ...
->>> In this level of file it is intended to name the Sequenz what was delvelopd for the test.
+>> Example: Bismut, Gadolinium , Manganese  ... \
+>> In this level of file it is intended to name the material what is got tested.\
+>>> 1.1.1\. List item\
+>>> Example: FID, SPin-Echo, Composit, ... \
+>>> In this level of file it is intended to name the Sequenz what was delvelopd for the test.\
 
 
 ## Comment for Experiment
