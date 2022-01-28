@@ -9,10 +9,10 @@ In the first Frame an Info of the set Experiment Filestruktur is presented. It w
 
 As a base setting all files will be generated in the relative Programfolder strukture in the foldername _Storage_vault_. If this is intendet to be changed, the Path is set in the module _varibales.py_ as a classvariable in the class _File_Settings_. It can be changed to a relative path as intendet. For example _/home/MR_Program_GUI/Storage_vault/TuGraz/..._ to bring it out of the source file Strukture.
 
-> 1. Sample Foldername
->    Example: TuGraz, Projekt MR, ...
->    In this level of file it is intended to name the projekt to what the Samples will be referenced.
->> 1.1\. List item
+> 1. Sample Foldername \
+>    Example: TuGraz, Projekt MR, ... \
+>    In this level of file it is intended to name the projekt to what the Samples will be referenced.\
+>> 1.1\. List item\
 >> Example: Bismut, Gadolinium , Manganese  ...
 >> In this level of file it is intended to name the material what is got tested.
 >>> 1.1.1\. List item
