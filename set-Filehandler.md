@@ -21,10 +21,17 @@ As a base setting all files will be generated in the relative Programfolder stru
 
 
 ## Comment for Experiment
+Both enterys should be used to add Infromation or make notes to what happend in the Experiment. 
+* The first area is arranged to be used for comments on the experiment. For example how the setup was altered or if alternative precautionn where taken. 
+* The second are is arranged to be used for comments on the Data which where gathered. For example if some intresting was seen in the Data. 
+On the butten press _save & close window_ the entery will be taken and if the corresponting .txt file exist the comment text will appendet. Otherwise if the file dose not exist a new file will be created inside the saved experiment file strukture.
 
 ## load Experiment-Parameters
+On the buttenpress _load pre_existing setting_ a file selecter will be opend. With this handler the _setting.cfg_ of the intended experiment can the loaded. For referenz the loaded experiment settings will be presented in the first frame.
+
 
 ## new Experiment-Parameters
+This last frame of this window is used to set up a new Experiment. It is able to recognise of for example a  
 
 ## save&close window
 
