@@ -20,4 +20,9 @@ By filling in the entery field
 * RX gain
 * TX gain
 
+### Timing of pulse
+
+
+
+
 
