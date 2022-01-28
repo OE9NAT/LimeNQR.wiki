@@ -17,11 +17,7 @@ By filling in the entery field
 ## Parameter description
 
 ### SDR Settings
-[ ] RX gain
-[ ] TX gain
-[ ]
-[ ]
-[ ]
-[ ]
-[ ]
+* RX gain
+* TX gain
+
 
