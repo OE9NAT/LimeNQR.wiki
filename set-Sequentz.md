@@ -26,6 +26,11 @@ By filling in the entery field
 ### Timing of pulse
 
 
+* gpio output is an array and consits of 4 parameters
+1. "enable" = 1 ; "disable" = 0
+2. padding0 parameter means
+
+
 
 
 
