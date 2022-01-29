@@ -14,8 +14,9 @@ In the folder Program the module "sequen.py" contains all nessesery classes and 
 On calling the sequenz window all parametes for the intended sequenz will be shown in the diagram of the sequenz with all its key paranetes specified.
 By filling in the entery field 
 
+---
 ## Parameter description
-
+___
 ![Sequenz diagramm](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Sequenz_4.JPG)
 
 ### SDR Settings
