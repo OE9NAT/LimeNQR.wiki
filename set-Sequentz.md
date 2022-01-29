@@ -16,8 +16,8 @@ By filling in the entery field
 
 ---
 ## Parameter description
-___
-![Sequenz diagramm](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Sequenz_4.JPG)
+
+
 
 ### SDR Settings
 * RX gain
