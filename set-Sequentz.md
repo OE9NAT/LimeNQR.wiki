@@ -26,9 +26,11 @@ By filling in the entery field
 ### Timing of pulse
 
 
-* gpio output is an array and consits of 4 parameters
+* gate output signal (l.t3d) is an array of numbers and consits of 4 parameters
 1. "enable" = 1 ; "disable" = 0
-2. padding0 parameter means
+2. Start enfold signale of the rising edge of the pulse. Must be negative if the output is used for example a gate signal to aktivate an amplifier before the pulse arrives.
+3. The shifts between the signal and the pulse
+4. End enfold signal on the falling edge of the pulse. Can be negative but is positive for a extended trailing signal.
 
 
 
