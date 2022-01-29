@@ -7,10 +7,10 @@ It takes two sets of standardised dictonarys, with parameterst from settings.cfg
 
 ![FID sequenz diagramm][fid_pic]
 
-# Spin Sequenz
+# Spin-Echo Sequenz
 ![Spin sequenz diagramm][spin_pic]
 
-# Composit Sequenz
+# Composite Pulse Sequenz
 ![Spin sequenz diagramm][comp_pic]
 
 # Spin_phase Sequenz
