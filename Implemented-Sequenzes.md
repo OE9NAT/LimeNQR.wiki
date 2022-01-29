@@ -8,16 +8,20 @@ It takes two sets of standardised dictonarys, with parameterst from settings.cfg
 ![FID sequenz diagramm][fid_pic]
 
 # Spin Sequenz
+![Spin sequenz diagramm][spin_pic]
 
 # Composit Sequenz
+![Spin sequenz diagramm][comp_pic]
 
 # Spin_phase Sequenz
+![Spin sequenz diagramm][spin_phase_pic]
 
 # Own Sequenz
 In this Sequenz the user can select the number of pulses wanted in the main window. For convenience of diplaying the maximum number of pulses was set to 10. All additional values can be set in the in the sequenz window. in th 
 ![Sequenz diagramm][own_pic]
 
 [fid_pic]: https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Sequenz_1.JPG
+[spin_pic]: https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Sequenz_2.JPG
 [comp_pic]: https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Sequenz_2.JPG
 [spin_phase_pic]: https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Sequenz_4.JPG
 [own_pic]: https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Sequenz_4.JPG
