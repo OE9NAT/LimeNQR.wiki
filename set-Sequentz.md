@@ -12,7 +12,9 @@ In the folder Program the module "sequen.py" contains all nessesery classes and 
 
 ## sequenz window
 On calling the sequenz window all parametes for the intended sequenz will be shown in the diagram of the sequenz with all its key paranetes specified.
-By filling in the entery field 
+By filling in the entery field and pressing the _save_ butten the all parameters are loaded and stored. Additionally the parameters will be updated in the experiment filestructure and for the "last run" option in the \program fillestrukture as well.  \ 
+
+## info box
 
 ---
 ## Parameter description
