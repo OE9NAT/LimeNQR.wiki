@@ -42,6 +42,14 @@ All parameters should be entered in the mentioned unit. Spacing counts when ther
 
 
 ### Timing of pulse
+Number of offsets and pulses is automatikaly set.
+The first offset is preset to 300 seconds as there are some hardware issues when started imidiatly.
+
+* Offsets
+  Set the time of the offset intended in µsec. 
+* Pulse
+  Set the time of the pulse intended in µsec. 
+
 
 ### Readout
 * Repetition time in ms
