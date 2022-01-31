@@ -22,20 +22,38 @@ By filling in the entery field
 ### SDR Settings
 * RX gain
 * TX gain
+* RX low_pass
+* TX low_pass
+* correction_tx_i_dc
+* correction_tx_q_dc
+* correction_tx_i_gain
+* correction_tx_q_gain
+* correcion_tx_phase
+* correction_rx_i_dc
+* correction_rx_q_dc
+* correction_rx_i_gain
+* correction_rx_q_gain
+* correcion_rx_phase
 
 ### Timing of pulse
 
-
+### Readout
+* Repetition time in ms
+* Acquire time in ms
 * gate output signal (l.t3d) is an array of numbers and consits of 4 parameters
   1. "enable" = 1 ; "disable" = 0
   2. Start enfold signale of the rising edge of the pulse. Must be negative if the output is used for example a gate signal to aktivate an amplifier before the pulse arrives.
   3. The shifts between the signal and the pulse
   4. End enfold signal on the falling edge of the pulse. Can be negative but is positive for a extended trailing signal.
+* Blanking time in ms
+* Window time in ms
+* number of averages
+* number of Repetition
 
 
-# Phase & Pulse-parameters
+### Phase & Pulse-parameters
 * phase_number array
-* phase_number array
+* phase_level array
 * phase_puls array
 * number_phase_level array
 * puls_amplitude
