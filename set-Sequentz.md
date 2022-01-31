@@ -33,6 +33,11 @@ By filling in the entery field
   4. End enfold signal on the falling edge of the pulse. Can be negative but is positive for a extended trailing signal.
 
 
-
+# Phase & Pulse-parameters
+* phase_number array
+* phase_number array
+* phase_puls array
+* number_phase_level array
+* puls_amplitude
 
 
