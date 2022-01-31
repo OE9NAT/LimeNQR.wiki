@@ -15,28 +15,31 @@ On calling the sequenz window all parametes for the intended sequenz will be sho
 By filling in the entery field and pressing the _save_ butten the all parameters are loaded and stored. Additionally the parameters will be updated in the experiment filestructure and for the "last run" option in the \program fillestrukture as well.  \ 
 
 ## Info Box & Plot
-For Information in the upper area of the Window on calling the Window the set Information will be displayed. The Plot should be a guidance on what sequenz and its number of pulses was selected. The timing of the pulse duration is an example and needs to be altered dependent on the sample material.
+For Information in the upper area of the Window on calling the Window the set Information will be displayed. The Plot should be a guidance on what sequenz and its number of pulses was selected. It should give a representation of what Parameters will set. The timing of the pulse duration is an example and needs to be altered dependent on the sample material.
 
 ---
 ## Parameter description
-
+All parameters should be entered in the mentioned unit. Spacing counts when there should be a array entered. 
 
 
 ### SDR Settings
-* RX gain
-* TX gain
-* RX low_pass
-* TX low_pass
-* correction_tx_i_dc
-* correction_tx_q_dc
-* correction_tx_i_gain
-* correction_tx_q_gain
-* correcion_tx_phase
-* correction_rx_i_dc
-* correction_rx_q_dc
-* correction_rx_i_gain
-* correction_rx_q_gain
-* correcion_rx_phase
+* RX gain (l.rgn) 
+* TX gain (l.tgn)  
+* RX low_pass (l.rlp)  
+* TX low_pass (l.tlp)  
+* correction_tx_i_dc (l.tdi)  
+* correction_tx_q_dc (l.tdp)  
+* correction_tx_i_gain (l.tgi)  
+* correction_tx_q_gain (l.tgp)  
+* correcion_tx_phase (l.tpc)  
+  Phase correction (I/Q)
+* correction_rx_i_dc (l.rgi)  
+* correction_rx_q_dc (l.rgp)  
+* correction_rx_i_gain (l.rdi)  
+* correction_rx_q_gain (l.rdq)  
+* correcion_rx_phase (l.rpc)
+  Phase correction (I/Q)
+
 
 ### Timing of pulse
 
