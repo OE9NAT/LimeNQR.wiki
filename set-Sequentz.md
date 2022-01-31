@@ -14,7 +14,8 @@ In the folder Program the module "sequen.py" contains all nessesery classes and 
 On calling the sequenz window all parametes for the intended sequenz will be shown in the diagram of the sequenz with all its key paranetes specified.
 By filling in the entery field and pressing the _save_ butten the all parameters are loaded and stored. Additionally the parameters will be updated in the experiment filestructure and for the "last run" option in the \program fillestrukture as well.  \ 
 
-## info box
+## Info Box & Plot
+For Information in the upper area of the Window on calling the Window the set Information will be displayed. The Plot should be a guidance on what sequenz and its number of pulses was selected. The timing of the pulse duration is an example and needs to be altered dependent on the sample material.
 
 ---
 ## Parameter description
