@@ -7,12 +7,10 @@ https://www.nonstopsystems.com/radio/frank_radio_dir-coupler.htm
 
 
 
-`
-```mermaid
+`mermaid
 graph TD;
     A-->B;
     A-->C;
     B-->D;
     C-->D;
-```
 `
