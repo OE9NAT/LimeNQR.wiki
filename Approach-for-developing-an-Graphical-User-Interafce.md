@@ -10,7 +10,13 @@ Description on how the development flow started.
 
 
 # Analysis and modeling      
-What is wanted from the system
+* What is wanted from the system.
+  dsds
+* Where should it run on.
+  The software was developed in minde that it will run with the hardware on linux PC
+
+
+
 
 # Stereotypes and properties setting 
 
