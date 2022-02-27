@@ -11,8 +11,9 @@ Description on how the development flow started.
 
 # Analysis and modeling      
 * What is wanted from the system.
-  dsds
-* Where should it run on.
+* Front end requirements for the system
+* Backend requiremnets for the system
+** Where should it run on.
   The software was developed in minde that it will run with the hardware on linux PC
 
 
