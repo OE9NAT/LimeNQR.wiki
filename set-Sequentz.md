@@ -7,7 +7,7 @@ generate with GUI and save Parameter to file
 
 
 ## call sequenz window
-In the folder Program the module "sequen.py" contains all nessesery classes and function needet to generate the sequenz file. The desine is by initializing the class sequenz all defalt parameters are set. By calling the windowfunktion  from the main window by selecting the squenz, the number of pulses can be selected.
+In the folder Program the module "sequen.py" contains all nessesery classes and function needet to generate the sequenz file. The desine is initializing the class sequenz and all defalt parameters are set. By calling the window funktion  from the main window by selecting the squenz, the number of pulses can be selected.
 ![Sequenz window for an FID sequenz](https://raw.githubusercontent.com/OE9NAT/bacharbeit/seq2class/images/win_seq_fid.JPG)
 
 ## sequenz window
@@ -73,3 +73,6 @@ The first offset is preset to 300 seconds as there are some hardware issues when
 * puls_amplitude
 
 
+```python
+print("hallo world")
+```
