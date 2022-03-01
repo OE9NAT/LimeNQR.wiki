@@ -8,6 +8,7 @@
 [home]: https://github.com/myproject/wiki/Home
 
 [start]: https://github.com/OE9NAT/bacharbeit/wiki/Home
+[main window]: https://github.com/OE9NAT/bacharbeit/wiki/Main-window
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
 [set Sequenz]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequentz
 
@@ -18,6 +19,10 @@
 - open cmd
 - run start.py 
 - GUI sgould start
+
+## [main window]
+- single Freq Measurment
+- band Freq Measurment
 
 ## [set File handling]
 - set experiment filestrukture
