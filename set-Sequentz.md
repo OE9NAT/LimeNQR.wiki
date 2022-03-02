@@ -1,4 +1,5 @@
-generate with GUI and save Parameter to file
+Generate and save Parameter for a new sequence 
+
 
 # Start parameter definition
 * Call inteded MR-Sequenz intendet tu unse frog main window. 
