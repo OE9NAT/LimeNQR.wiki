@@ -1,6 +1,6 @@
 The Main window is separated in different Frames which is device in Topics.
 ![main window](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/win_main.JPG)
-
+***
 # Measurment Settings
 In this Frame all Parameters are about setting the frequency for the measurement. 
 With the Setup described the maximum frequency is defined as ______ MHz and the minimum frequency is defined as ____ MHz.
@@ -18,6 +18,7 @@ This SAVE all Butten will save the parameter entered in the main window to the _
 ## load saved settings
 This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _setting.cfg_ file form a previous experiment and load its set parameters. 
 
+***
 # Tune&Match Settings
 In this Frame all main boundary parameters are presented for tuning and matching of the resonant circuit of the test chamber. It is to be notated that the hardware is still in development and placeholder are sill in the software in present.
 ## Tune U_max
@@ -37,15 +38,22 @@ It will initialize the sending the data to the Microcontroller over serial to wr
 ## MC COMport
 Used to set the communication port for the microcontroller. This needs to be adopted, if the system is not able to connect or an alternative controller wants to be used.
 
+
+***
 # info box
 In this Frame all vital information's is presented. It updates its Infomration in an update routine from the last set parameters in the system files.
 ## Experiment Filstructure
-This register present the set experiment Strukture where all acquire information will be stored. It is divided into subfolders for **Sample** following **Experiment** and last the **Daten**. For more information go to [ set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
+This register present the set experiment Strukture where all acquire information will be stored. It is divided into subfolders for **Sample** following **Experiment** and last the **Daten**. For more information go to [set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
 ## Puls info
+This register presents in a short summery the set Puls information. 
 ## set FID sequence
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The FID Sequence consist of one pulse and all of its trailing parameters.
 ## set Spin-Echo sequence
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Spin-Echo Sequence consist of two pulses and all of its trailing parameters.
 ## set Comp_Echo phase sequence
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Composit Echo Sequence consist of two pulses and all of its trailing parameters.
 ## own sequence
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. With this Sequence a arbitrary number of now limited to ten pulses and all of its trailing parameters can be generated.
 
 # Buttens
 ## Load last run
