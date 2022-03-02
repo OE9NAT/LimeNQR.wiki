@@ -2,21 +2,21 @@ Generate and save Parameter for a new sequence
 
 
 # Start parameter definition
-* Call inteded MR-Sequenz intendet tu unse frog main window. 
-*In the sequenz window the parameters of the puls an the boundarys need to be filled in as the intendes Sequenz wanted
-* With the butten [ Save ] the parameters will be saved to clipboard .cfg file for preperations to [ RUN ] the sequenz.
+* Call inteded MR-Sequenc intendet tu unse frog main window. 
+*In the sequence window the parameters of the puls an the boundarys need to be filled in as the intendes sequence wanted
+* With the butten [ Save ] the parameters will be saved to clipboard .cfg file for preperations to [ RUN ] the sequence.
 
 
-## call sequenz window
-In the folder Program the module "sequen.py" contains all nessesery classes and function needet to generate the sequenz file. The desine is initializing the class sequenz and all defalt parameters are set. By calling the window funktion  from the main window by selecting the squenz, the number of pulses can be selected.
-![Sequenz window for an FID sequenz](https://raw.githubusercontent.com/OE9NAT/bacharbeit/seq2class/images/win_seq_fid.JPG)
+## call sequenc window
+In the folder Program the module "sequen.py" contains all nessesery classes and function needet to generate the sequenc file. The desine is initializing the class sequenc and all defalt parameters are set. By calling the window funktion  from the main window by selecting the squenz, the number of pulses can be selected.
+![Sequenc window for an FID sequenc](https://raw.githubusercontent.com/OE9NAT/bacharbeit/seq2class/images/win_seq_fid.JPG)
 
-## sequenz window
-On calling the sequenz window all parametes for the intended sequenz will be shown in the diagram of the sequenz with all its key paranetes specified.
+## sequenc window
+On calling the sequenc window all parametes for the intended sequenc will be shown in the diagram of the sequenc with all its key paranetes specified.
 By filling in the entery field and pressing the _save_ butten the all parameters are loaded and stored. Additionally the parameters will be updated in the experiment filestructure and for the "last run" option in the \program fillestrukture as well.  \ 
 
 ## Info Box & Plot
-For Information in the upper area of the Window on calling the Window the set Information will be displayed. The Plot should be a guidance on what sequenz and its number of pulses was selected. It should give a representation of what Parameters will set. The timing of the pulse duration is an example and needs to be altered dependent on the sample material.
+For Information in the upper area of the Window on calling the Window the set Information will be displayed. The Plot should be a guidance on what sequenc and its number of pulses was selected. It should give a representation of what Parameters will set. The timing of the pulse duration is an example and needs to be altered dependent on the sample material.
 
 ---
 ## Parameter description
