@@ -57,10 +57,16 @@ This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/se
 
 # Buttens
 ## Load last run
+Load all last set parameters from _settings_last_run.cfg_. This can be helpful if the settings want to be reloaded from the last run experiment. 
 ## RUN
+This will call the funktion _def: send_sdr()_ in the module _run_external_. With the set Parameters from it will select what sequence it will run. After the sequence all gather information will be plotted in the main window.
 ## Filestrukture
+This calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler) for updating the experiment file structure.
 ## PLOT
+This calls a new window for data evaluation and plotting of the acquisitions data. 
+!! room for expansion!!
 ## Save & Close
+It will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
 ## Test
 
 # Results plot
