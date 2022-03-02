@@ -68,13 +68,18 @@ This calls a new window for data evaluation and plotting of the acquisitions dat
 ## Save & Close
 It will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
 ## Test
-
+A blank Butten for expansion of the Program.
+***
 # Results plot
-
+Plot the data what is acquirer in the experiment. With the toolbar a quick data analysis should be possible. with the 
 ## Time
+This will take the _.../prgram/scan_data_time.csv_ file and plot its value.
 ## Frequency
-## Taskbar 
+This will take the _.../prgram/scan_data_freq.csv_ file and plot its value.
 ## auto-update plot
+This updates the plotted information from the file in a timed iteration. 
+
+
 
 # Logger
-In this scrollbar, information of the running Program shall be save 
+In this scrollbar, information of the running Program will be published. Additionally also a logfile will be written in the background for later debugging. This File can also be used to check if all parameters are set wright.
