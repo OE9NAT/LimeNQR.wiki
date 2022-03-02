@@ -10,24 +10,37 @@ The start frequency defines the point where the measurement begins. It will be e
 ## END frequency
 The end frequency defines the point where the measurement stops. It will be entered in the units Mega-Hertz (MHz).
 ## frequency steps
-The frequency steps defines the number of points for the measurement, which will be linearly spaced between the start and end frequency. It will be entered in steps.
+The frequency steps defines the number of points for the measurement, which will be linearly spaced between the start and end frequency. It will be entered in whole steps.
 ## average
+The average step defines how many repetition will be taken for averaging the signal. It will be entered in whole step count.
 ## SAVE all
+This SAVE all Butten will save the parameter entered in the main window to the _setting_last_run.cfg_ for preparation of running the experiment.
 ## load saved settings
+This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _setting.cfg_ file form a previous experiment and load its set parameters. 
 
 # Tune&Match Settings
+In this Frame all main boundary parameters are presented for tuning and matching of the resonant circuit of the test chamber. It is to be notated that the hardware is still in development and placeholder are sill in the software in present.
 ## Tune U_max
+Maximum tune voltage that will be sweep up to. 
 ## Match U_max
+Maximum match voltage that will be sweep up to. 
 ## Number of freq
+The step size of the frequency seeped in volts. 
 ## LUT Size
+??
 ## Read TN_file
-## Send to Arduino
-## Arduino COMport
+This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _tune_match.csv_ file and load its set parameters. 
+
+## Send to MC
+It will initialize the sending the data to the Microcontroller over serial to writing the tune and match parameters to its storage. While the ongoing Measurement the represented values will be set on the matching network.
+
+## MC COMport
+Used to set the communication port for the microcontroller. This needs to be adopted, if the system is not able to connect or an alternative controller wants to be used.
 
 # info box
-## Sample 
-## Experiment
-## Daten
+In this Frame all vital information's is presented. It updates its Infomration in an update routine from the last set parameters in the system files.
+## Experiment Filstructure
+This register present the set experiment Strukture where all acquire information will be stored. It is divided into subfolders for **Sample** following **Experiment** and last the **Daten**. For more information go to [ set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
 ## Puls info
 ## set FID sequence
 ## set Spin-Echo sequence
