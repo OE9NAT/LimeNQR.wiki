@@ -3,7 +3,7 @@ Generate and save Parameter for a new sequence
 
 # Start parameter definition
 * Call inteded MR-Sequenc intendet tu unse frog main window. 
-*In the sequence window the parameters of the puls an the boundarys need to be filled in as the intendes sequence wanted
+* In the sequence window the parameters of the puls an the boundarys need to be filled in as the intendes sequence wanted
 * With the butten [ Save ] the parameters will be saved to clipboard .cfg file for preperations to [ RUN ] the sequence.
 
 
