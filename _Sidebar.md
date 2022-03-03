@@ -2,9 +2,13 @@
 
 [start]: https://github.com/OE9NAT/bacharbeit/wiki/Home
 [main window]: https://github.com/OE9NAT/bacharbeit/wiki/Main-window
+[develop GUI]:https://github.com/OE9NAT/bacharbeit/wiki/Approach-for-developing-an-Graphical-User-Interafce
+
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
 [set sequence]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequentz
 [Hardware check]: https://github.com/OE9NAT/bacharbeit/wiki/Hardware
+
+
 [referenz]:https://github.com/OE9NAT/bacharbeit/wiki/referenz
 
 
@@ -37,6 +41,7 @@
 ## Results
 - plot data
 - save to file structure
+- [develop GUI]
 
 ## [referenz]
 
