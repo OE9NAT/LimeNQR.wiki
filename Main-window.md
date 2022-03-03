@@ -1,10 +1,11 @@
-The Main window is separated in different Frames which is device in Topics.
+The Main window is separated in different Frames which divides it into specific topics. All Frames are dynamically resized dependent to size of the window.
 ![main window](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/win_main.JPG)
 ***
 # Measurment Settings
 In this Frame all Parameters are about setting the frequency for the measurement. 
 With the Setup described the maximum frequency is defined as ______ MHz and the minimum frequency is defined as ____ MHz.
-For single frequency sequences only the start frequency and the number of averages will be taken.
+For single frequency sequences only the start frequency and the number of averages will be taken. Additionally the frequency step can be set to 1.
+
 ## START frequency
 The start frequency defines the point where the measurement begins. It will be entered in the units Mega-Hertz (MHz).
 ## END frequency
@@ -22,13 +23,13 @@ This load saved settings Butten will prompted you with a file handler window. It
 # Tune&Match Settings
 In this Frame all main boundary parameters are presented for tuning and matching of the resonant circuit of the test chamber. It is to be notated that the hardware is still in development and placeholder are sill in the software in present.
 ## Tune U_max
-Maximum tune voltage that will be sweep up to. 
+Maximum tune voltage that will be sweep up to. Sweeping will always be started from 0V.
 ## Match U_max
-Maximum match voltage that will be sweep up to. 
+Maximum match voltage that will be sweep up to. Sweeping will always be started from 0V.
 ## Number of freq
-The step size of the frequency seeped in volts. 
+The step size of the frequency sweped in volts. 
 ## LUT Size
-Is the look up table size of the resolution for the tune and match matrix. It generates the  as are as the voltage resolution
+Is the look up table size of the resolution for the tune and match matrix. It generates the matrix for the voltage set for tune and match.
 ## Read TN_file
 This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _tune_match.csv_ file and load its set parameters. 
 
@@ -41,17 +42,17 @@ Used to set the communication port for the microcontroller. This needs to be ado
 
 ***
 # info box
-In this Frame all vital information's is presented. It updates its Infomration in an update routine from the last set parameters in the system files.
-## Experiment Filstructure
-This register present the set experiment Strukture where all acquire information will be stored. It is divided into subfolders for **Sample** following **Experiment** and last the **Daten**. For more information go to [set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
-## Puls info
-This register presents in a short summery the set Puls information. 
+In this Frame all vital information's is presented. It updates its Information in an update routine from the last set parameters in the system files.
+## Experiment File structure
+This register presents the set experiment Structure where all acquire information will be stored. It is divided into subfolders for **Sample** following **Experiment** and last folder the **Data**. For more information go to [set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
+## Pulse info
+This register presents in a short summery the set Pulse information. 
 ## set FID sequence
 This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The FID Sequence consist of one pulse and all of its trailing parameters.
 ## set Spin-Echo sequence
 This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Spin-Echo Sequence consist of two pulses and all of its trailing parameters.
 ## set Comp_Echo phase sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Composit Echo Sequence consist of two pulses and all of its trailing parameters.
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The composite Echo Sequence consist of two pulses and all of its trailing parameters.
 ## own sequence
 This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. With this Sequence a arbitrary number of now limited to ten pulses and all of its trailing parameters can be generated.
 
