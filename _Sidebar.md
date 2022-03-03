@@ -4,6 +4,7 @@
 [main window]: https://github.com/OE9NAT/bacharbeit/wiki/Main-window
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
 [set sequence]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequentz
+[Hardware check]: https://github.com/OE9NAT/bacharbeit/wiki/Hardware
 [referenz]:https://github.com/OE9NAT/bacharbeit/wiki/referenz
 
 
@@ -27,7 +28,7 @@
 - select type of sequence
 - save parameter
 
-## Hardware check
+## [Hardware check]
 - questioned material
 - Arduino connections
 - tune and match
