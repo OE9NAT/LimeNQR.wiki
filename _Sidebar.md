@@ -1,12 +1,7 @@
-# Introduction
+# Introduction [home]
 
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-* [File handler] [set-Filehandler]
 
 [home]: https://github.com/myproject/wiki/Home
-
 [start]: https://github.com/OE9NAT/bacharbeit/wiki/Home
 [main window]: https://github.com/OE9NAT/bacharbeit/wiki/Main-window
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
