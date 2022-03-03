@@ -5,6 +5,9 @@ https://adilmalikn.wordpress.com/2018/06/29/experimenting-with-directional-coupl
 http://www.ok2kkw.com/00003016/komparator/smerova_odbocnice_pcb/smerova_odbocnice_en.htm
 https://www.nonstopsystems.com/radio/frank_radio_dir-coupler.htm
 
+% Lukas Kaltenlierter
+% Andrin 
+
 
 
 ```mermaid
