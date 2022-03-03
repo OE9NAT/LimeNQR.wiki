@@ -19,6 +19,7 @@ This SAVE all Butten will save the parameter entered in the main window to the _
 ## load saved settings
 This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _setting.cfg_ file form a previous experiment and load its set parameters. 
 
+
 ***
 # Tune&Match Settings
 In this Frame all main boundary parameters are presented for tuning and matching of the resonant circuit of the test chamber. It is to be notated that the hardware is still in development and placeholder are sill in the software in present.
@@ -56,6 +57,8 @@ This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/se
 ## own sequence
 This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. With this Sequence a arbitrary number of now limited to ten pulses and all of its trailing parameters can be generated.
 
+
+***
 # Buttens
 ## Load last run
 Load all last set parameters from _settings_last_run.cfg_. This can be helpful if the settings want to be reloaded from the last run experiment. 
@@ -70,6 +73,8 @@ This calls a new window for data evaluation and plotting of the acquisitions dat
 It will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
 ## Test
 A blank Butten for expansion of the Program.
+
+
 ***
 # Results plot
 Plot the data what is acquirer in the experiment. With the toolbar a quick data analysis should be possible. with the 
