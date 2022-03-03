@@ -86,6 +86,6 @@ This will take the _.../prgram/scan_data_freq.csv_ file and plot its value.
 This updates the plotted information from the file in a timed iteration. 
 
 
-
+***
 # Logger
 In this scrollbar, information of the running Program will be published. Additionally also a logfile will be written in the background for later debugging. This File can also be used to check if all parameters are set wright.
