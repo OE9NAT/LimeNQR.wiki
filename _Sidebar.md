@@ -6,6 +6,8 @@
 
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
 [set sequence]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence
+[single Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/single-Freq-Measurement
+[band Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/band-Freq-Measurement
 [Hardware check]: https://github.com/OE9NAT/bacharbeit/wiki/Hardware
 
 
@@ -20,8 +22,8 @@
 - GUI should start
 
 ## [main window]
-- ![single Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/singel-Freq-Measurement
-- band Freq Measurement
+- [single Freq Measurement]
+- [band Freq Measurement]
 
 ## [set File handling]
 - set experiment file structure
