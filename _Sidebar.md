@@ -5,7 +5,7 @@
 [develop GUI]:https://github.com/OE9NAT/bacharbeit/wiki/Approach-for-developing-an-Graphical-User-Interafce
 
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
-[set sequence]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequentz
+[set sequence]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence
 [Hardware check]: https://github.com/OE9NAT/bacharbeit/wiki/Hardware
 
 
