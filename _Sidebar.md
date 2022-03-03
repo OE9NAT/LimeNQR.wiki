@@ -20,7 +20,7 @@
 - GUI should start
 
 ## [main window]
-- ![single Freq Measurement]: https://github.com/OE9NAT/bacharbeit/wiki/singel-Freq-Measurement
+- [single Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/singel-Freq-Measurement
 - band Freq Measurement
 
 ## [set File handling]
