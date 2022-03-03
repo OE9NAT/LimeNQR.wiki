@@ -28,7 +28,7 @@ Maximum match voltage that will be sweep up to.
 ## Number of freq
 The step size of the frequency seeped in volts. 
 ## LUT Size
-??
+Is the look up table size of the resolution for the tune and match matrix. It generates the  as are as the voltage resolution
 ## Read TN_file
 This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _tune_match.csv_ file and load its set parameters. 
 
