@@ -10,7 +10,8 @@
 [start]: https://github.com/OE9NAT/bacharbeit/wiki/Home
 [main window]: https://github.com/OE9NAT/bacharbeit/wiki/Main-window
 [set File handling]: https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler
-[set Sequenz]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequentz
+[set sequence]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequentz
+[referenz]:https://github.com/OE9NAT/bacharbeit/wiki/referenz
 
 
 
@@ -18,19 +19,19 @@
 - Pull repo to local PC
 - open cmd
 - run start.py 
-- GUI sgould start
+- GUI should start
 
 ## [main window]
-- single Freq Measurment
-- band Freq Measurment
+- single Freq Measurement
+- band Freq Measurement
 
 ## [set File handling]
-- set experiment filestrukture
+- set experiment file structure
 - add comments to the Experiment and Data
-- "save and cloase"
+- "save and close"
 
-## [set Sequenz]
-- select type of Sequenz
+## [set sequence]
+- select type of sequence
 - save parameter
 
 ## Hardware check
@@ -41,6 +42,7 @@
 
 ## Results
 - plot data
-- save to Filestrukture
+- save to file structure
 
-## fishished
+## [referenz]
+
