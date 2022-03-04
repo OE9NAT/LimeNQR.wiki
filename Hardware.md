@@ -13,7 +13,9 @@
 
 
 # check
-??
+[ ] now open coax
+[ ] Right voltages set in the power supply
+[ ] intended sequence selected dependent on the set up hardware 
 
 # info
-??
+* what is important??
