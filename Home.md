@@ -1,7 +1,7 @@
 # Welcome to the bacharbeit wiki!
 
 Get startet to run the Magnetic Resonance Imaging - Contrast Agent Analyse Controller
-NQR [https://www.tugraz.at/institutes/imt/research/nuclear-quadrupole-resonance/]
+NQR [NQR](https://www.tugraz.at/institutes/imt/research/nuclear-quadrupole-resonance/)
 Overview of the Strukture of the Program.
 ![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Untitled%20Diagram.drawio.png)
 
