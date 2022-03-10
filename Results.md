@@ -1,18 +1,23 @@
 What can it do 
-+ handle user input requests for running a sequence
-+ select implemented sequence
-+ generate new Sequence
-+ 
++ Handle user input requests for running a Sequence
++ Select implemented Sequence
++ Generate new Sequence
++ Run measurments on the Hardware
++ Plot recorded measurments
++ Handle experiment Data for commenting and organied storing
 
 What can it do not sow well
 + mechanical tune and match is partly implemented for a selected number of Sequences 
 + automatic tune and match is prepared for implemented for band frequency Sequences 
++ Reanalyse recorded measurments
 
 What can it not do
 + fly to the moon
-+ 
++ Automatic tuning and Matchin Network is in the works 
 
 Expantion
-* hardware bounder management
-* 
+* Hardware boundary conditions management
+* Evaluate recorded measurments
+* Compare recorded measurments 
+* more appealing frot end designe
 
