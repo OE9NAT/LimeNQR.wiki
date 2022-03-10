@@ -8,7 +8,9 @@
 [set sequence]: https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence
 [single Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/single-Freq-Measurement
 [band Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/band-Freq-Measurement
-[Hardware check]: https://github.com/OE9NAT/bacharbeit/wiki/Hardware
+[Hardware check]:https://github.com/OE9NAT/bacharbeit/wiki/Hardware
+
+[Results]:https://github.com/OE9NAT/bacharbeit/wiki/Results
 
 
 [referenz]:https://github.com/OE9NAT/bacharbeit/wiki/referenz
@@ -40,7 +42,7 @@
 - tune and match
 - SDR connections
 
-## Results
+## [Results]
 - plot data
 - save to file structure
 - [develop GUI]
