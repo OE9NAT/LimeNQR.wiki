@@ -21,5 +21,3 @@ After selectingt all parameters and setting its limits for the range of intrest 
 For ease of use in the main window there is a window with a plot available. It will allow a detailed analysis of the last measured data and for all previus ones a selected window for re-evaluation is avalebel to the left side of the main window.
 
 Have a good measurment.
-
-<a href='https://de.wikipedia.org/wiki/Wikipedia:Hauptseite'>Test</a>
