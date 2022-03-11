@@ -9,6 +9,7 @@
 [single Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/single-Freq-Measurement
 [band Freq Measurement]:https://github.com/OE9NAT/bacharbeit/wiki/band-Freq-Measurement
 [Hardware check]:https://github.com/OE9NAT/bacharbeit/wiki/Hardware
+[first run]:https://github.com/OE9NAT/bacharbeit/wiki/Run-my-first-Experiment
 
 [Results]:https://github.com/OE9NAT/bacharbeit/wiki/Results
 
@@ -41,6 +42,7 @@
 - Arduino connections
 - tune and match
 - SDR connections
+- [first run]
 
 ## [Results]
 - plot data
