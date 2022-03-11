@@ -11,6 +11,7 @@ Description on how the development flow started.
 
 # Analysis and modeling      
 * What is wanted from the system.
+* What are the custemers expectations from the Projekt
 * Front end requirements for the system
 * Backend requiremnets for the system
 ** Where should it run on.
