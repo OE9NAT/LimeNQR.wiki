@@ -1,6 +1,12 @@
 Participated People:
 Hermann ,Andre, Lukas, Julia
 
+Main Project is based on:
+Andre link
+Lukas dip link
+Julia bach link
+
+
 
 
 Links:
