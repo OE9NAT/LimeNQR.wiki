@@ -1,8 +1,8 @@
-# Welcome to the bacharbeit wiki!
-
-Get startet to run the Magnetic Resonance Imaging - Contrast Agent Analyse Controller
-Overview of the Strukture of the Program.
+# Welcome to the wiki!
+```
+Projekt overview on the runing the Magnetic Resonance Imaging - Contrast Agent Analyse Controller
 The Projekt iniated on the system for using an SDR for NQR [NQR](https://www.tugraz.at/institutes/imt/research/nuclear-quadrupole-resonance/) analysis. 
+``
 
 ![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Untitled%20Diagram.drawio.png)
 
