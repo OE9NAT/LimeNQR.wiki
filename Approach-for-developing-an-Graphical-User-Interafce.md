@@ -22,6 +22,14 @@ Description on how the development flow started.
 # Stereotypes and properties setting 
 
 # Documentation
+Writing notes on the side while wiring is madatory for keeping the system in a predetermined structure. This summery of a Program is not only imported when handing over a Projekt or Subsections to other people but also for self evaluation. This enables the Projekt to be monitered and keep it on track of what the custemer demanded.
+
+# Script generation 
+While writing a Programm, testing shall be done continuoussly on the system where at the end it will run on. This is importand to not have some bad experience at the end as the software in this projekt is very hardware dependent.
+
+# GUI customization 
+Frontend developmend is essential for the look of the workflow and hence essenctial for a good user experience.
+
 
 ## Referenzes
 
