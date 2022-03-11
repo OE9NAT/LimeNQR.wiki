@@ -1,6 +1,6 @@
 # Welcome to the wiki!
 
-Projekt overview on the runing the Magnetic Resonance Imaging - Contrast Agent Analyse Controller.
+Projekt overview on the running the Magnetic Resonance Imaging - Contrast Agent Analyse Controller.
 The Projekt iniated on the system for using an SDR for [NQR](https://www.tugraz.at/institutes/imt/research/nuclear-quadrupole-resonance/) analysis. 
 
 
