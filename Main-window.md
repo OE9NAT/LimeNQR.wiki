@@ -1,49 +1,50 @@
-The Main window is separated in different Frames which divides it into specific topics. All Frames are dynamically resized dependent to size of the window.
-![main window](https://github.com/OE9NAT/bacharbeit/blob/main/images/main_window_0.png)
+The Main window is subdivided in different frames according to the different functional categories. All Frames are dynamically resized depending on the size of the window.
+![main window](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/win_main.JPG)
 ***
-# Measurment Settings
-In this Frame all Parameters are about setting the frequency for the measurement. 
-With the Setup described the maximum frequency is defined as ______ MHz and the minimum frequency is defined as ____ MHz.
-For single frequency sequences only the start frequency and the number of averages will be taken. Additionally the frequency step can be set to 1.
+# Measurement Settings
+In this frame the desired frequency band to be scanned and the step size are defined. 
+With the Setup described the maximum frequency is defined as ______ MHz and the minimum frequency is defined as ____ MHz. ##?? what is meant here (HS) ??##
+For single frequency NQR/NMR measurements the frequency is specified in the field 'start frequency'. Additionally the frequency step can ##?? can or must (HS)??## be set to 1.
 
 ## START frequency
-The start frequency defines the point where the measurement begins. It will be entered in the units Mega-Hertz (MHz).
+The start frequency defines the first frequency of the spectrum. ##?? please specify the unit (MHz) as a label in the frame ??##
 ## END frequency
-The end frequency defines the point where the measurement stops. It will be entered in the units Mega-Hertz (MHz).
+The end frequency defines the last frequency of the spectrum. ##?? please specify the unit (MHz) as a label in the frame ??##
 ## frequency steps
-The frequency steps defines the number of points for the measurement, which will be linearly spaced between the start and end frequency. It will be entered in whole steps.
-## average
-The average step defines how many repetition will be taken for averaging the signal. It will be entered in whole step count.
+'frequency steps' defines the number of points of the spectrum. The span will be linearly spaced between the start and end frequency. It will be entered in whole steps ##?? what does that mean (HS) Must be an integer number ? ??##.
+## averages
+'averages' is the number of repetitions for averaging the signal. It will be entered in whole step count ##?? what does that mean (HS) Must be an integer number ? ??##.
 ## SAVE all
-This SAVE all Butten will save the parameter entered in the main window to the _setting_last_run.cfg_ for preparation of running the experiment.
+'SAVE all' saves the sequence parameters entered in the main window to the file _setting_last_run.cfg_ .
 ## load saved settings
-This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _setting.cfg_ file form a previous experiment and load its set parameters. 
+'load saved settings' will prompt a file handler window for selecting a saved _setting.cfg_ file from a previous experiment. After selection and confirmation the file is loaded and the respective parameters are set. 
 
 
 ***
-# Tune&Match Settings
-In this Frame all main boundary parameters are presented for tuning and matching of the resonant circuit of the test chamber. It is to be notated that the hardware is still in development and placeholder are sill in the software in present.
-## Tune U_max
-Maximum tune voltage that will be sweep up to. Sweeping will always be started from 0V.
-## Match U_max
-Maximum match voltage that will be sweep up to. Sweeping will always be started from 0V.
+# Settings for Tuning & Matching
+In this Frame the parameters for automatic tuning and matching of electronically tuneable probeheads are defined. As the hardware is still partially under development, the software still contains some placeholders for future adaptations. The voltages refer to the reverse bias of varactor diodes in the probeheads for controlling tuning and matching when varying the frequency. 
+## Tuning U_max
+Maximum tuning voltage at the end of the sweep. Sweeping will always be started from 0V.
+## Matching U_max
+Maximum matching voltage at the end of the sweep. Sweeping will always be started from 0V.
 ## Number of freq
-The step size of the frequency sweped in volts. 
+The step size of the voltage. 
 ## LUT Size
 Is the look up table size of the resolution for the tune and match matrix. It generates the matrix for the voltage set for tune and match.
-## Read TN_file
-This load saved settings Butten will prompted you with a file handler window. It will allow you to select a _tune_match.csv_ file and load its set parameters. 
+##?? what does that mean ? From that description I have no idea ! ??##
+## Read T/M_file
+This butten will prompt a file handler window for selecting a _tune_match.csv_ file and load the respective parameters. 
 
 ## Send to MC
-It will initialize the sending the data to the Microcontroller over serial to writing the tune and match parameters to its storage. While the ongoing Measurement the represented values will be set on the matching network.
+This button initializes the transmission of the tuning and matching parameters to the Microcontroller over a serial port. While the ongoing Measurement the represented values will be set on the matching network. ##?? what is meant ? the MC will control the respective voltages during a wideband scan ? (HS) ??##
 
 ## MC COMport
-Used to set the communication port for the microcontroller. This needs to be adopted, if the system is not able to connect or an alternative controller wants to be used.
+Used to set the communication port for the microcontroller. The respective port name must be set according to the availablity from the system. A change of the controller may also require a change of the port.
 
 
 ***
 # info box
-In this Frame all vital information's is presented. It updates its Information in an update routine from the last set parameters in the system files.
+In this frame all vital informations are summarized. These informationa are updated ## in a routine from the last set parameters in the system files ##?? what exactly is meant ? (HS) ??##.
 ## Experiment File structure
 This register presents the set experiment Structure where all acquire information will be stored. It is divided into subfolders for **Sample** following **Experiment** and last folder the **Data**. For more information go to [set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
 ## Pulse info
@@ -66,9 +67,9 @@ Load all last set parameters from _settings_last_run.cfg_. This can be helpful i
 This will call the funktion _def: send_sdr()_ in the module _run_external_. With the set Parameters from it will select what sequence it will run. After the sequence all gather information will be plotted in the main window.
 ## Filestrukture
 This calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler) for updating the experiment file structure.
-## Re-Evaluate and Visualization
+## PLOT
 This calls a new window for data evaluation and plotting of the acquisitions data. 
-!!  under construction !!
+!! room for expansion!!
 ## Save & Close
 It will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
 ## Test
