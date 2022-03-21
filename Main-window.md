@@ -66,7 +66,7 @@ Load all last set parameters from _settings_last_run.cfg_. This can be helpful i
 This will call the funktion _def: send_sdr()_ in the module _run_external_. With the set Parameters from it will select what sequence it will run. After the sequence all gather information will be plotted in the main window.
 ## Filestrukture
 This calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler) for updating the experiment file structure.
-## PLOT
+## Re-Evaluate and Visualization
 This calls a new window for data evaluation and plotting of the acquisitions data. 
 !! room for expansion!!
 ## Save & Close
