@@ -12,7 +12,7 @@ This Program will first chek the right version of python. It will also chek if a
 
 After loading the setting.cfg file the program will check all parameters for plausilbility and if all hardware limitations are met.
 
-Lanching the main.py will show the GUI of the main Window. It is desined that everythink can be started and controled from there. It will allow the user to load preset files from previus measuremnts but he can also set some new variables.
+Launching main.py will show the GUI of the main Window. All important functions can be started and controlled from this GUI. It will allow the user to load preset files from previus measuremnts but he can also set some new variables.
 
 After selectingt all parameters and setting its limits for the range of intrest the information can first be send to the Arduino to set the resonat circuit and than to the SDR for sweeping the frequency band. When all measured infromation is collected it will be stored in the file struckture as devined in de main GUI for later analyses.
 
