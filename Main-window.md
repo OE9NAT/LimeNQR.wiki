@@ -46,9 +46,9 @@ Used to set the communication port for the microcontroller. The respective port 
 # info box
 In this frame all vital informations are summarized. These informationa are updated ## in a routine from the last set parameters in the system files ##?? what exactly is meant ? (HS) ??##.
 ## Experiment File structure
-This register presents the set experiment Structure where all acquire information will be stored. It is divided into subfolders for **Sample** following **Experiment** and last folder the **Data**. For more information go to [set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
+All data, settings and logs concerning a particular experiment are stored according to a defined file structure within individual folders, one for for each experiment. Each experiment folder is organized in subfolders called **Sample**, **Experiment** and **Data**. For more information go to [set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
 ## Pulse info
-This register presents in a short summery the set Pulse information. 
+This register presents a short summary of the pulse settings ##?? is that correct? (HS) ??##. 
 ## set FID sequence
 This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The FID Sequence consist of one pulse and all of its trailing parameters.
 ## set Spin-Echo sequence
@@ -60,7 +60,7 @@ This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/se
 
 
 ***
-# Buttens
+# Buttons
 ## Load last run
 Load all last set parameters from _settings_last_run.cfg_. This can be helpful if the settings want to be reloaded from the last run experiment. 
 ## RUN
