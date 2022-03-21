@@ -50,23 +50,23 @@ All data, settings and logs concerning a particular experiment are stored accord
 ## Pulse info
 This register presents a short summary of the pulse settings ##?? is that correct? (HS) ??##. 
 ## set FID sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The FID Sequence consist of one pulse and all of its trailing parameters.
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The FID Sequence consist of one pulse and all of its trailing parameters. ##?? what are 'trailing parameters' ? (HS) ??##
 ## set Spin-Echo sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Spin-Echo Sequence consist of two pulses and all of its trailing parameters.
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Spin-Echo Sequence consist of two pulses and all of its trailing parameters. ##?? what are 'trailing parameters' ? (HS) ??##
 ## set Comp_Echo phase sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The composite Echo Sequence consist of two pulses and all of its trailing parameters.
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The composite Echo Sequence consist of two pulses and all of its trailing parameters. ##?? what are 'trailing parameters' ? (HS) ??##
 ## own sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. With this Sequence a arbitrary number of now limited to ten pulses and all of its trailing parameters can be generated.
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. With this Sequence a arbitrary number of now limited to ten pulses and all of its trailing parameters can be generated. ##?? what are 'trailing parameters' ? (HS) ??##
 
 
 ***
 # Buttons
 ## Load last run
-Load all last set parameters from _settings_last_run.cfg_. This can be helpful if the settings want to be reloaded from the last run experiment. 
+Load all parameters from _settings_last_run.cfg_. This can be helpful if the settings of the last experiment should be restored. 
 ## RUN
-This will call the funktion _def: send_sdr()_ in the module _run_external_. With the set Parameters from it will select what sequence it will run. After the sequence all gather information will be plotted in the main window.
-## Filestrukture
-This calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler) for updating the experiment file structure.
+This button will call the function _def: send_sdr()_ in the module _run_external_. With the set Parameters from it will select what sequence it will run. ##?? sentence reads horrible - what does it mean ? (HS) ??## After completion of the measurement the data will be plotted in the main window.
+## File structure
+This button calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler) for updating the experiment file structure.
 ## PLOT
 This calls a new window for data evaluation and plotting of the acquisitions data. 
 !! room for expansion!!
