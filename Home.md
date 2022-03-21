@@ -2,7 +2,8 @@
 
 Get startet to run the nuclear quadrupole resonance [(NQR)](https://www.tugraz.at/institute/ibi/research/nuclear-quadrupole-resonance/) spectroscopy with an software defined radio (SDR).
 
-[comment]:# NQR [NQR](https://www.tugraz.at/institutes/imt/research/nuclear-quadrupole-resonance/)
+***
+
 Overview of the Strukture of the Program.
 ![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Untitled%20Diagram.drawio.png)
 
