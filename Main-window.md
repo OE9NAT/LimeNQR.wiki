@@ -1,5 +1,5 @@
 The Main window is separated in different Frames which divides it into specific topics. All Frames are dynamically resized dependent to size of the window.
-![main window](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/win_main.JPG)
+![main window](https://github.com/OE9NAT/bacharbeit/blob/main/images/main_window_0.png)
 ***
 # Measurment Settings
 In this Frame all Parameters are about setting the frequency for the measurement. 
