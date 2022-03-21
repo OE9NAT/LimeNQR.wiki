@@ -1,6 +1,7 @@
 # Welcome to the bacharbeit wiki!
 
-Get startet to run the Magnetic Resonance Imaging - Contrast Agent Analyse Controller
+Get startet to run the nuclear quadrupole resonance [(NQR)](https://www.tugraz.at/institutes/ibi/research/nuclear-quadrupole-resonance/) spectroscopy with an software defined radio (SDR).
+
 NQR [NQR](https://www.tugraz.at/institutes/imt/research/nuclear-quadrupole-resonance/)
 Overview of the Strukture of the Program.
 ![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Untitled%20Diagram.drawio.png)
