@@ -68,25 +68,25 @@ This button will call the function _def: send_sdr()_ in the module _run_external
 ## File structure
 This button calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler) for updating the experiment file structure.
 ## PLOT
-This calls a new window for data evaluation and plotting of the acquisitions data. 
-!! room for expansion!!
+This calls a new window for plotting the acquired data. 
+!! room for expansion!! ##?? ?(HS) ??##
 ## Save & Close
-It will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
+This button will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
 ## Test
-A blank Butten for expansion of the Program.
+A blank button for extension of the program. ##?? what kind of extension ? (HS) ??##
 
 
 ***
-# Results plot
+# Results plot  ## where do I find that item in the figure ?
 Plot the data what is acquirer in the experiment. With the toolbar a quick data analysis should be possible. with the 
-## Time
-This will take the _.../prgram/scan_data_time.csv_ file and plot its value.
-## Frequency
-This will take the _.../prgram/scan_data_freq.csv_ file and plot its value.
+## Time     ## ?? see comment in the figure, rename !, e.g. temporal signal' (HS) ??##
+This will take the _.../prgram/scan_data_time.csv_ file and plot the time course of the NMR/NQRsignal.
+## Frequency ## ?? see comment in the figure, rename !, e.g. spectrum' (HS) ??##
+This will take the _.../prgram/scan_data_freq.csv_ file and plot the spectrum of the NMR/NQR signal.
 ## auto-update plot
-This updates the plotted information from the file in a timed iteration. 
+This button updates the plotted information from the file in a timed iteration. ##?? what is 'timed iteration ? (HS) ??##
 
 
 ***
-# Logger
-In this scrollbar, information of the running Program will be published. Additionally also a logfile will be written in the background for later debugging. This File can also be used to check if all parameters are set wright.
+# Logger ##?? is that what in the figure is called 'DEBUG' ??##
+In this scrollbar ??## not in the scrollbar, in the respective window ! ??## information of tasks during runtime of a sequence is presented. Additionally also a logfile will be written in the background for later debugging. This File can also be used to check if all parameters have been set correctly.
