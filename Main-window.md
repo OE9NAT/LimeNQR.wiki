@@ -4,16 +4,20 @@ The Main window is subdivided in different frames according to the different fun
 # Measurement Settings
 In this frame the desired frequency band to be scanned and the step size are defined. 
 With the Setup described the maximum frequency is defined as ______ MHz and the minimum frequency is defined as ____ MHz. ##?? what is meant here (HS) ??##
-For single frequency NQR/NMR measurements the frequency is specified in the field 'start frequency'. Additionally the frequency step can ##?? can or must (HS)??## be set to 1.
+For single frequency NQR/NMR measurements the frequency is specified in the field 'start frequency'. In addition, the frequency step must be set to less than two.
 
 ## START frequency
-The start frequency defines the first frequency of the spectrum. ##?? please specify the unit (MHz) as a label in the frame ??##
+The start frequency defines the first frequency of the spectrum. The unit of the input value happens in mega heart (MHz).
 ## END frequency
-The end frequency defines the last frequency of the spectrum. ##?? please specify the unit (MHz) as a label in the frame ??##
+The end frequency defines the last frequency of the spectrum. The unit of the input value happens in mega heart (MHz).
 ## frequency steps
-'frequency steps' defines the number of points of the spectrum. The span will be linearly spaced between the start and end frequency. It will be entered in whole steps ##?? what does that mean (HS) Must be an integer number ? ??##.
+'frequency steps' defines the number of points of the spectrum. The span will be linearly spaced between the start and end frequency. It will be entered in positive integer number (uint16).
+##?? what does that mean (HS) Must be an integer number ? ??##.
+
 ## averages
-'averages' is the number of repetitions for averaging the signal. It will be entered in whole step count ##?? what does that mean (HS) Must be an integer number ? ??##.
+'averages' is the number of repetitions for averaging the signal. It will be entered in positive integer.
+##?? what does that mean (HS) Must be an integer number ? ??##.
+
 ## SAVE all
 'SAVE all' saves the sequence parameters entered in the main window to the file _setting_last_run.cfg_ .
 ## load saved settings
