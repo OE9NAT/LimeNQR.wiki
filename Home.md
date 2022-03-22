@@ -1,4 +1,4 @@
-# Welcome to the bacharbeit wiki!
+# Welcome to the "LimeNQR" wiki!
 
 Get startet to run the nuclear quadrupole resonance [(NQR)](https://www.tugraz.at/institute/ibi/research/nuclear-quadrupole-resonance/) spectroscopy with an software defined radio (SDR).
 
