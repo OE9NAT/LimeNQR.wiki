@@ -8,9 +8,9 @@ Overview of the Strukture of the Program.
 ![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Untitled%20Diagram.drawio.png)
 
 ## Start guide
-To start gui run start.py file.
+To start the GUI, run start.py file.
 
-This Program will first chek the right version of python. It will also chek if all necessary imports and modulse are available.
+The Program will first check for thr right version of Python. It will also check if all necessary imports and modulse are present on the system.
 
 After loading the setting.cfg file the program will check all parameters for plausilbility and if all hardware limitations are met.
 
