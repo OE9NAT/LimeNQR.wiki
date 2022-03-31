@@ -1,12 +1,14 @@
 # Welcome to the "LimeNQR" wiki!
 
+
+[comment]: # (https://asciiflow.com/#/ )
 Get startet to run the nuclear quadrupole resonance [(NQR)](https://www.tugraz.at/institute/ibi/research/nuclear-quadrupole-resonance/) spectroscopy with an software defined radio (SDR).
 
 ***
 
 Overview of the Strukture of the Program.
-![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/on_hardware2/images/Untitled%20Diagram.drawio.png)
-
+![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/main/images/flow.png)
+***
 ## Start guide
 To start the GUI, run start.py file.
 
