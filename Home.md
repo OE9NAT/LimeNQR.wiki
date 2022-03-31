@@ -6,7 +6,7 @@ Get startet to run the nuclear quadrupole resonance [(NQR)](https://www.tugraz.a
 
 ***
 
-Overview of the Strukture of the Program.
+Overview of how the program is Struktured.
 ![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/main/images/flow.png)
 ***
 ## Start guide
