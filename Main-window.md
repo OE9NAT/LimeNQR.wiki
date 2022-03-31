@@ -3,7 +3,7 @@ The Main window is subdivided in different frames according to the different fun
 ***
 # Measurement Settings
 In this frame the desired frequency band to be scanned and the step size are defined. 
-With the Setup described the maximum frequency is defined as ______ MHz and the minimum frequency is defined as ____ MHz. ##?? what is meant here (HS) ??##
+With the Setup described the minimum frequency is defined as 30 MHz and the maximum frequency is defined as 300 MHz. 
 For single frequency NQR/NMR measurements the frequency is specified in the field 'start frequency'. In addition, the frequency step must be set to less than two.
 
 ## START frequency
@@ -12,11 +12,9 @@ The start frequency defines the first frequency of the spectrum. The unit of the
 The end frequency defines the last frequency of the spectrum. The unit of the input value happens in mega heart (MHz).
 ## frequency steps
 'frequency steps' defines the number of points of the spectrum. The span will be linearly spaced between the start and end frequency. It will be entered in positive integer number (uint16).
-##?? what does that mean (HS) Must be an integer number ? ??##.
 
 ## averages
-'averages' is the number of repetitions for averaging the signal. It will be entered in positive integer.
-##?? what does that mean (HS) Must be an integer number ? ??##.
+'averages' is the number of repetitions for averaging the signal. It will be entered in positive integer number (uint16).
 
 ## SAVE all
 'SAVE all' saves the sequence parameters entered in the main window to the file _setting_last_run.cfg_ .
@@ -32,35 +30,33 @@ Maximum tuning voltage at the end of the sweep. Sweeping will always be started 
 ## Matching U_max
 Maximum matching voltage at the end of the sweep. Sweeping will always be started from 0V.
 ## Number of freq
-The step size of the voltage. 
+The step size of the frequency. Must be selected sufficiently enough for an detaild measurment. 
 ## LUT Size
-Is the look up table size of the resolution for the tune and match matrix. It generates the matrix for the voltage set for tune and match.
-##?? what does that mean ? From that description I have no idea ! ??##
+Is the look up table size of the resolution for the voltages of the tune and match file matrix. It generates the matrix from 0 volts up to the sepified maximum voltages to be set for tune and match circuit. 
 ## Read T/M_file
 This butten will prompt a file handler window for selecting a _tune_match.csv_ file and load the respective parameters. 
 
 ## Send to MC
-This button initializes the transmission of the tuning and matching parameters to the Microcontroller over a serial port. While the ongoing Measurement the represented values will be set on the matching network. ##?? what is meant ? the MC will control the respective voltages during a wideband scan ? (HS) ??##
-
+This button initializes the transmission of the tuning and matching parameters to the Microcontroller over a serial port. While the ongoing Measurement the represented values will be set on the matching network. The MC will control the respective voltages multi frequency measurment.
 ## MC COMport
 Used to set the communication port for the microcontroller. The respective port name must be set according to the availablity from the system. A change of the controller may also require a change of the port.
 
 
 ***
 # info box
-In this frame all vital informations are summarized. These informationa are updated ## in a routine from the last set parameters in the system files ##?? what exactly is meant ? (HS) ??##.
+In this frame all vital informations are summarized. These informationa are updated in a iterative routine from the set parameters in the system files to keep the presented information up to date.
 ## Experiment File structure
 All data, settings and logs concerning a particular experiment are stored according to a defined file structure within individual folders, one for for each experiment. Each experiment folder is organized in subfolders called **Sample**, **Experiment** and **Data**. For more information go to [set Filehandler](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler)
 ## Pulse info
-This register presents a short summary of the pulse settings ##?? is that correct? (HS) ??##. 
+This register presents a short summary of the Sequence settings.
 ## set FID sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The FID Sequence consist of one pulse and all of its trailing parameters. ##?? what are 'trailing parameters' ? (HS) ??##
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The FID Sequence consist of one pulse and all of its trailing parameters. This trailing parameters are for example the amplitude but also can be hardware specifi amplification values. 
 ## set Spin-Echo sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Spin-Echo Sequence consist of two pulses and all of its trailing parameters. ##?? what are 'trailing parameters' ? (HS) ??##
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The Spin-Echo Sequence consist of two pulses and all of its trailing parameters. 
 ## set Comp_Echo phase sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The composite Echo Sequence consist of two pulses and all of its trailing parameters. ##?? what are 'trailing parameters' ? (HS) ??##
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. The composite Echo Sequence consist of two pulses and all of its trailing parameters. 
 ## own sequence
-This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. With this Sequence a arbitrary number of now limited to ten pulses and all of its trailing parameters can be generated. ##?? what are 'trailing parameters' ? (HS) ??##
+This will launch the [set Sequence](https://github.com/OE9NAT/bacharbeit/wiki/set-Sequence) Window. With this Sequence a arbitrary number of now limited to ten pulses and all of its trailing parameters can be generated.
 
 
 ***
@@ -73,24 +69,22 @@ This button will call the function _def: send_sdr()_ in the module _run_external
 This button calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wiki/set-Filehandler) for updating the experiment file structure.
 ## PLOT
 This calls a new window for plotting the acquired data. 
-!! room for expansion!! ##?? ?(HS) ??##
+!! room for expansion !! More development needs to be invested
 ## Save & Close
 This button will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
 ## Test
-A blank button for extension of the program. ##?? what kind of extension ? (HS) ??##
+A blank button for testing and extension of the program. This can also be used for debugging.
 
 
 ***
-# Results plot  ## where do I find that item in the figure ?
-Plot the data what is acquirer in the experiment. With the toolbar a quick data analysis should be possible. with the 
-## Time     ## ?? see comment in the figure, rename !, e.g. temporal signal' (HS) ??##
-This will take the _.../prgram/scan_data_time.csv_ file and plot the time course of the NMR/NQRsignal.
-## Frequency ## ?? see comment in the figure, rename !, e.g. spectrum' (HS) ??##
+# Results plot  ## where do I find that item in the figure ? (HS) ??## ???
+Plot the data what is acquirer in the experiment. With the toolbar a quick data analysis will be possible. 
+# The time domain signal will taken from the _.../prgram/scan_data_time.csv_ file and plot the time course of the NMR/NQRsignal.
+## Frequency
 This will take the _.../prgram/scan_data_freq.csv_ file and plot the spectrum of the NMR/NQR signal.
 ## auto-update plot
-This button updates the plotted information from the file in a timed iteration. ##?? what is 'timed iteration ? (HS) ??##
-
+This button will start an automatic timed iteration of the plotted information from the file. 
 
 ***
-# Logger ##?? is that what in the figure is called 'DEBUG' ??##
-In this scrollbar ??## not in the scrollbar, in the respective window ! ??## information of tasks during runtime of a sequence is presented. Additionally also a logfile will be written in the background for later debugging. This File can also be used to check if all parameters have been set correctly.
+# Debug Logger
+This frame can be scrolled. Information of the tasks during a runtime of a sequence is presented. Additionally also a logfile will be written in the background for later debugging. This File can also be used to check if all parameters have been set correctly.
