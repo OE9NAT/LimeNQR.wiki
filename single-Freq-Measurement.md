@@ -21,5 +21,6 @@ For this sequence a 90° pulse gets generated.
 ## Spin-Echo sequence
 For this sequence a 90° following a 180° pulse gets generated.
 ## Composite pulse sequence
+A Pulse sequence which changes its phase with time, i.e. undergoes phase modulation. It is used for suppressing coil ringdown and other artefacts synchronous to the RF-pulse
 ## Spin echo phase sequence
 For this sequence a 90° following a 180° pulse gets generated. Additionally the second pulse gets transmitted with different phase shifts.
