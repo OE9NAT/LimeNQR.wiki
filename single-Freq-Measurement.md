@@ -15,11 +15,9 @@ With saving the entered parameters all parameters will be updated in the sequenc
 For this sequence a 90° pulse gets generated.
 | Sequence      |  FID |
 |---------------|---|
-| number Pulses |   |
-|               |   |
-|               |   |
-|               |   |
-|               |   |
+| number Pulses | 1  |
+|     phases      |  0 |
+
 ## Spin-Echo sequence
 For this sequence a 90° following a 180° pulse gets generated.
 ## Composite pulse sequence
