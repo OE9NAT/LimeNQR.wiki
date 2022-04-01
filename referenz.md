@@ -2,11 +2,11 @@ Participated People:
 Hermann ,Andre, Lukas, Julia
 
 Main Project is based on:
-- Andre link
-- Lukas dip link
+- [Pulsed and continuous-wave magnetic resonance spectroscopy using a low-cost software-defined radio](https://aip.scitation.org/doi/10.1063/1.5127746) 
+- [Software Defined Radio based Nuclear Quadrupole Resonance Spectrometer](www.tugraz.at)
 
 related to:
-- Julia bach link
+- [Automatic tuning and matching](https://github.com/jupfi/ATM)
 
 
 
