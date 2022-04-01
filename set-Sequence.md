@@ -7,23 +7,23 @@ Generate and save Parameter for a new sequence
 * With the butten [ Save ] the parameters will be saved to the sequnce.cfg file for preperations to [ RUN ] the sequence from the main window.
 
 
-## call sequenc window
+# call sequenc window
 In the folder program the module "win_sequenz.py" contains all necessary classes and function needet to generate the sequence file. The design initializes the class Window_seq and all default parameters are set. A predfined number of pulses for preconfigured sequences can be selected from like for example a FID sequnce.
 ![Sequenc window for an FID sequenc](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_seq_fid.JPG)
 
-## sequenc window
+# sequenc window
 On calling the sequenc window all parametes for the intended sequenc will be shown in the diagram of the sequenc with all its key paranetes specified.
 By filling in the entery field and pressing the _save_ butten the all parameters are loaded and stored. Additionally the parameters will be updated in the experiment filestructure and for the "last run" option in the \program fillestrukture as well.  \ 
 
-## Info Box &Plot
+# Info Box &Plot
 For information, the set information is displayed in the upper left area of the window when the window is called. The plot to the right side visualises which sequence and its pulse number was selected. It give a representation of what parameters represent what values for correct timing. The timing of the pulse duration is set in µs and can be changed depending on the sample material.
 
 ---
-## Parameter description
+# Parameter description
 All parameters should be entered in the mentioned unit. Spacing counts when there should be a array entered. 
 
 
-### SDR Settings
+## SDR Settings
 With the butten [ SDR settings hide ] the frame can be hidden for an clean praesentation
 * RX gain (l.rgn) in dB
 * TX gain (l.tgn) in dB 
@@ -41,7 +41,7 @@ With the butten [ SDR settings hide ] the frame can be hidden for an clean praes
 * correcion_rx_phase (l.rpc)  Phase correction (I/Q)
 
 
-### Timing of pulse
+# Timing of pulse
 Number of offsets and pulses is automatikaly generated dependent on the sequence.
 The first offset is preset to 300 seconds as there are some hardware issues when started imidiatly.
 
