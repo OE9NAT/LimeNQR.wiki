@@ -12,7 +12,7 @@ What can it do not sow well:
 + Reanalyse recorded measurments
 + Broad band freaquncy measurments
 
-What can it not do:
+:x: What can it not do:
 + fly to the moon
 + Automatic tuning and Matchin Network is in the works 
 
