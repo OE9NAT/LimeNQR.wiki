@@ -1,4 +1,5 @@
-Projekt Supervisor:\\
+Projekt Supervisor:
+
 Hermann Scharfetter Ao.Univ.-Prof. Dipl.-Ing. Dr. techn. from [TU Graz,  Institute of Medical Engineering](https://www.tugraz.at/institute/imt/institute/team/)
 
 Main Project is based on:
