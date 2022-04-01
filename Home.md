@@ -1,10 +1,6 @@
 # Welcome to the "LimeNQR" wiki!
 
-
-[comment]: # (https://asciiflow.com/#/ )
-Get startet to run the nuclear quadrupole resonance [(NQR)](https://www.tugraz.at/institute/ibi/research/nuclear-quadrupole-resonance/) spectroscopy with an software defined radio (SDR).
-
-Get startet to run a Software Defined Radio (SDR), which is used for the Nuclear Quadrupole Resonance (NQR) spectroscopy with an intuitive gaphical user interface (GUI) and a automatic data handling system. It is essential for a efficient testing and measuring. A automated structured overview minimises the risk of experiment errors an the loss of important acquired data. Additionally a Sequence generator was implemented with the ability to dynamic select, from one pulse up to ten pulses. The GUI is able to be used to set the represented Phases from φmin = 0 up till φmax = 2π for every pulse and all the hardware specific parameters.
+Get startet to run a Software Defined Radio (SDR), which is used for the Nuclear Quadrupole Resonance [(NQR)](https://www.tugraz.at/institute/ibi/research/nuclear-quadrupole-resonance/)  spectroscopy with an intuitive gaphical user interface (GUI) and a automatic data handling system. It is essential for a efficient testing and measuring. A automated structured overview minimises the risk of experiment errors an the loss of important acquired data. Additionally a Sequence generator was implemented with the ability to dynamic select, from one pulse up to ten pulses. The GUI is able to be used to set the represented Phases from φmin = 0 up till φmax = 2π for every pulse and all the hardware specific parameters.
 
 
 ***
