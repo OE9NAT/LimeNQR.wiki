@@ -33,3 +33,18 @@ Front-end development is crucial for the look and feel of the workflow and hence
 <a href='https://realpython.com/python-gui-tkinter/'>Tkinter pyhton guides</a> \
 <a href='https://docs.python.org/3.8/library/tk.html'>Tkinter library 3.8</a> \
 
+#Code snipets
+##butten
+
+```python
+puls_button = tk.Button(info_box, text="Set FID Sequence", command=lambda: Sequenz.window_sequenz("fid", self.get_values(), "1", value_set))
+puls_button.grid(row=3, column=0, columnspan=2,padx=2, pady=2, sticky="ew")
+```
+##entery
+```python
+freq_start_input = tk.Entry(self.frame_measure, textvariable=freq_start, justify="right", fg="black", bg="white", width=10)
+freq_start_input.grid(row=1, column=1, sticky="ew", padx=5, pady=5)
+freq_start_input.insert(0, "000")
+tk.Label(self.frame_measure, text="MHz").grid(row=1, column=2)
+freq_start_input.focus()
+```
