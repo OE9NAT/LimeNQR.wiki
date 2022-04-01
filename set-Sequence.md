@@ -2,20 +2,20 @@ Generate and save Parameter for a new sequence
 
 
 # Start parameter definition
-* Call inteded MR-Sequenc intendet tu unse frog main window. 
-* In the sequence window the parameters of the puls an the boundarys need to be filled in as the intendes sequence wanted
-* With the butten [ Save ] the parameters will be saved to clipboard .cfg file for preperations to [ RUN ] the sequence.
+* Calling the inteded MR sequenc in the main window. 
+* In the sequence window the parameters of the puls an the boundary conditions need to be filled in as the intended sequence wanted.
+* With the butten [ Save ] the parameters will be saved to the sequnce.cfg file for preperations to [ RUN ] the sequence.
 
 
 ## call sequenc window
-In the folder Program the module "sequen.py" contains all nessesery classes and function needet to generate the sequenc file. The desine is initializing the class sequenc and all defalt parameters are set. By calling the window funktion  from the main window by selecting the squenz, the number of pulses can be selected.
-![Sequenc window for an FID sequenc](https://raw.githubusercontent.com/OE9NAT/bacharbeit/seq2class/images/win_seq_fid.JPG)
+In the folder program the module "win_sequenz.py" contains all necessary classes and function needet to generate the sequence file. The design initializes the class Window_seq and all default parameters are set.
+![Sequenc window for an FID sequenc](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_seq_fid.JPG)
 
 ## sequenc window
 On calling the sequenc window all parametes for the intended sequenc will be shown in the diagram of the sequenc with all its key paranetes specified.
 By filling in the entery field and pressing the _save_ butten the all parameters are loaded and stored. Additionally the parameters will be updated in the experiment filestructure and for the "last run" option in the \program fillestrukture as well.  \ 
 
-## Info Box & Plot
+## Info Box &Plot
 For Information in the upper area of the Window on calling the Window the set Information will be displayed. The Plot should be a guidance on what sequenc and its number of pulses was selected. It should give a representation of what Parameters will set. The timing of the pulse duration is an example and needs to be altered dependent on the sample material.
 
 ---
