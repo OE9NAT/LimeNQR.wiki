@@ -1,4 +1,4 @@
-What can it do:
+:heavy_check_mark: What can it do:
 + Handle user input requests for running a Sequence
 + Select implemented Sequence
 + Generate new Sequence
@@ -6,7 +6,7 @@ What can it do:
 + Plot recorded measurments
 + Handle experiment Data for commenting and organied storing
 
-What can it do not sow well:
+:exclamation: What can it do not sow well:
 + mechanical tune and match is partly implemented for a selected number of Sequences 
 + automatic tune and match is prepared for implemented for band frequency Sequences 
 + Reanalyse recorded measurments
@@ -16,7 +16,7 @@ What can it do not sow well:
 + fly to the moon
 + Automatic tuning and Matchin Network is in the works 
 
-Expantion:
+:pushpin: Expantion:
 * Hardware boundary conditions management
 * Evaluate recorded measurments
 * Compare recorded measurments 
