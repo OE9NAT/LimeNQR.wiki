@@ -22,3 +22,5 @@ Expantion:
 * Compare recorded measurments 
 * more appealing frot end designe
 
+More information will be written outin the [.pdf dokumentation](https://github.com/OE9NAT/bacharbeit/blob/main/Bachelorthesis_malin.pdf).
+
