@@ -6,13 +6,13 @@ Main Project is based on:
 - [Pulsed and continuous-wave magnetic resonance spectroscopy using a low-cost software-defined radio](https://aip.scitation.org/doi/10.1063/1.5127746) 
 - [Software Defined Radio based Nuclear Quadrupole Resonance Spectrometer](www.tugraz.at)
 
-related to:
+Cooperations:
 - [Automatic tuning and matching](https://github.com/jupfi/ATM)
 
 
 
 
-helpfull Links:
+helpful Links:
 - https://mr.copernicus.org/articles/1/105/2020/
 - https://limemicro.com/community/ultra-low-cost-limesdr-based-nmr-spectrometer/
 - https://github.com/pavel-demin/red-pitaya-notes/issues/503
