@@ -35,13 +35,13 @@ Front-end development is crucial for the look and feel of the workflow and hence
 
 # Code snipets
 ## Butten
-A short example of hof a Butten is defined
+A short example of how a butten is defined.
 ```python
 puls_button = tk.Button(info_box, text="Set FID Sequence", command=lambda: Sequenz.window_sequenz("fid", self.get_values(), "1", value_set))
 puls_button.grid(row=3, column=0, columnspan=2,padx=2, pady=2, sticky="ew")
 ```
 ## Entery
-A short example of how a entery area is defined
+A short example of how a entery area is defined.
 ```python
 freq_start_input = tk.Entry(self.frame_measure, textvariable=freq_start, justify="right", fg="black", bg="white", width=10)
 freq_start_input.grid(row=1, column=1, sticky="ew", padx=5, pady=5)
