@@ -12,19 +12,19 @@ Description of how the flow of development begins and progresses through the dev
 
 # Analysis and modeling      
 * What is wanted from the system.
-* What are the custemers expectations from the Projekt
+* What are the custemers expectations for the Projekt
 * Front end requirements for the system
-* Backend requiremnets for the system is theterment by where should it run on. In this Proekt the software was developed in minde that it will run with the hardware on linux PC. It can be limited used as well on a Windows PC.
+* The requirements for the backend depend on which system it is to run on. In this project the software was developed to run with the hardware on a Linux PC. However, it can also be used on a Windows PC to a limited extent.
 
 
 # Documentation
-Writing notes on the side while wiring is madatory for keeping the system in a predetermined structure. This summery of a Program is not only imported when handing over a Projekt or Subsections to other people but also for self evaluation. This enables the Projekt to be monitered and keep it on track of what the custemer demanded.
+Writing notes on the side during software implementation is essential to keep the system in a predetermined structure. This style of a programing is used not only when handing over a project or subsections to others, but also for self-assessment. This makes it possible to monitor the project and keep it on the track that the customer has requested.
 
 # Script generation 
-While writing a Programm, testing shall be done continuoussly on the system where at the end it will run on. This is importand to not have some bad experience at the end as the software in this projekt is very hardware dependent. The testing should alsow include the custemer at selected sepstones for evaluation if the Projekt to keept it on track of ist demands.
+During the writing of a program, tests must be continuously performed on the system on which it will run in the end. This is important in order not to have a bad experience at the end, since the software in this project is very hardware dependent. Testing should also involve the customer at predefined stepstones to evaluate the project and meet the requirements.
 
 # GUI customization 
-Frontend developmend is essential for the look of the workflow and hence essenctial for a good user experience. Special application alwais have its pros and cons as they are desiend for a niche application. For this idear they are hilly specialised in one of this task but it is therefor not expected to work well in others.
+Front-end development is crucial for the look and feel of the workflow and hence essenctial for a good user experience. Special applications always have their advantages and disadvantages, as they are developed for a specific application. For this reason, they are highly specialized for one task, but they are not expected to work well in other areas.
 
 
 ## Referenzes
