@@ -40,7 +40,7 @@ A short example of hof a Butten is defined
 puls_button = tk.Button(info_box, text="Set FID Sequence", command=lambda: Sequenz.window_sequenz("fid", self.get_values(), "1", value_set))
 puls_button.grid(row=3, column=0, columnspan=2,padx=2, pady=2, sticky="ew")
 ```
-##entery
+## Entery
 A short example of how a entery area is defined
 ```python
 freq_start_input = tk.Entry(self.frame_measure, textvariable=freq_start, justify="right", fg="black", bg="white", width=10)
