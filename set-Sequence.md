@@ -79,7 +79,3 @@ This will only be shown if it is inkludet in the sequence.
 For a better overview and to reduce the window size, the option to hide certain frames has been implemented. In the following window the SDR settings can be toggeled with the press of the butten.
 ![seq_fid_hide](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_seq_fid_hide.JPG)
 
-
-```python
-print("hallo world")
-```
