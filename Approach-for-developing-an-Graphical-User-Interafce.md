@@ -1,4 +1,4 @@
-Description on how the development flow started and gets adoped throu the development phases of a Projekt. 
+Description of how the flow of development begins and progresses through the development phases of a project. 
 
 |   | Phases                             |
 |---|------------------------------------|
