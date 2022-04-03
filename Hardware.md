@@ -1,5 +1,5 @@
 
-# setup of hardware with requirements
+# Setup of hardware with requirements
 ![hardware setup](https://github.com/OE9NAT/bacharbeit/blob/main/images/singlefreq2.png)
 * PC with python installed
 * Software Defined Radio used the hardware LimeSDR with frequency range from 100 kHz up to 3,8 GHz
@@ -12,7 +12,7 @@
 
 
 
-# check
+# Check
 + now open coax connection
 + Right voltages set in the power supply
 + intended sequence selected dependent on the set up hardware 
