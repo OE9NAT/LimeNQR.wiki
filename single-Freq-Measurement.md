@@ -10,7 +10,8 @@ Measuring at one Frequency. For this measurement setting in the main Window the 
 Select the intended sequence in the main window. A new window will be opened to select the parameters of the selected sequence type.
 With saving the entered parameters all parameters will be updated in the sequence file ready for the experiment execution when [RUN](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#run) is pressed.
 
-# Info to the sequenc
+# Info to the sequenc,
+The following 
 ## FID sequence
 For this sequence a 90° pulse gets generated.
 
