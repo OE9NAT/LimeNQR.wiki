@@ -79,13 +79,14 @@ A blank button for testing and extension of the program. This can also be used f
 
 
 ***
-# Results plot  ## where do I find that item in the figure ? (HS) ??## ???
-Plot the data what is acquirer in the experiment. With the toolbar a quick data analysis will be possible. 
-# The time domain signal will taken from the _.../prgram/scan_data_time.csv_ file and plot the time course of the NMR/NQRsignal.
-## Frequency
-This will take the _.../prgram/scan_data_freq.csv_ file and plot the spectrum of the NMR/NQR signal.
+# Plot  
+In the right bottem corner, the Plot shows the data what is acquirer in the last experiment. With the toolbar a quick data analysis will be possible. 
+## Time domain signal
+The time domain signal will be taken from the _.../prgram/scan_data_time.csv_ file and plot the time course of the NMR/NQRsignal.
+## Frequency domain singal
+The frequency domain singal will take the _.../prgram/scan_data_freq.csv_ file and plot the spectrum of the NMR/NQR signal.
 ## auto-update plot
-This button will start an automatic timed iteration of the plotted information from the file. 
+This button will start an automatic timed iteration of loading the plotted information from the files. 
 
 ***
 # Debug Logger
