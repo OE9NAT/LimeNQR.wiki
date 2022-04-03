@@ -70,8 +70,10 @@ This button calls the [set Filehanlder](https://github.com/OE9NAT/bacharbeit/wik
 ## PLOT
 This calls a new window for plotting the acquired data. 
 !! room for expansion !! More development needs to be invested
+
 ## Save & Close
 This button will save all entered parameters and close all windows. This can be helpful if you close the Program and later reload all saved parameters with [load last run](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#load-last-run).
+
 ## Test
 A blank button for testing and extension of the program. This can also be used for debugging.
 
