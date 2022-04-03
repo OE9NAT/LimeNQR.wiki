@@ -11,7 +11,7 @@ Select the intended sequence in the main window. A new window will be opened to 
 With saving the entered parameters all parameters will be updated in the sequence file ready for the experiment execution when [RUN](https://github.com/OE9NAT/bacharbeit/wiki/Main-window#run) is pressed.
 
 # Info to the sequenc,
-The following 
+The following sequence are implemented with its predefined parameters.
 ## FID sequence
 For this sequence a 90° pulse gets generated.
 
