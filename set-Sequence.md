@@ -1,21 +1,21 @@
 Generate and save Parameter for a new sequence 
 
 
-# Start parameter definition
+# Start parameter definition 
 * Calling the inteded sequenc in the main window. 
 * In the sequence window the parameters of the puls an the boundary conditions need to be filled in as the intended sequence wanted.
 * With the butten [ Save ] the parameters will be saved to the sequnce.cfg file for preperations to [ RUN ] the sequence from the main window.
 
 
 # call sequenc window
-In the folder program the module "win_sequenz.py" contains all necessary classes and function needet to generate the sequence file. The design initializes the class Window_seq and all default parameters are set. A predfined number of pulses for preconfigured sequences can be selected from like for example a FID sequnce.
+In the folder program the module "win_sequenz.py" contains all necessary classes and function needet to generate the _setting_sequence.cfg_ file. The design initializes the class Window_seq and all default parameters are set. A predfined number of pulses for preconfigured sequences can be selected from like for example a FID sequnce.
 ![Sequenc window for an FID sequenc](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_seq_fid.JPG)
 
 # sequenc window
 On calling the sequenc window all parametes for the intended sequenc will be shown in the diagram of the sequenc with all its key paranetes specified.
 By filling in the entery field and pressing the _save_ butten the all parameters are loaded and stored. Additionally the parameters will be updated in the experiment filestructure and for the "last run" option in the \program fillestrukture as well.  \ 
 
-# Info Box &Plot
+# Info Box & Plot
 For information, the set information is displayed in the upper left area of the window when the window is called. The plot to the right side visualises which sequence and its pulse number was selected. It give a representation of what parameters represent what values for correct timing. The timing of the pulse duration is set in µs and can be changed depending on the sample material.
 
 ---
@@ -42,8 +42,8 @@ With the butten [ SDR settings hide ] the frame can be hidden for an clean praes
 
 
 # Timing of pulse
-Number of offsets and pulses is automatikaly generated dependent on the sequence.
-The first offset is preset to 300 seconds as there are some hardware issues when started imidiatly.
+The number of offsets and pulses is generated automatically depending on the sequence.
+The first offset is set to 300 seconds, because otherwise hardware problems will occur, if the program is started immediately.
 
 * Offsets
   Set the time of the offset intended in µsec. 
@@ -70,8 +70,8 @@ This will only be shown if it is inkludet in the sequence.
 * phase_number array a list of integer for every puls
 * phase_level array a list of integer for every puls
 * phase_puls array a list of integer for every puls
-* number_phase_level 
-* puls_amplitude defallt set to
+* number_phase_level defallt set to 1
+* puls_amplitude defallt set to 1
 
 ![Spin_echo_phase_sequnce](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_spin_echo_phase_seq.JPG)
 
