@@ -10,6 +10,10 @@
 * Sample Coil with Tuning and Matching Network
 * Low Noise Amplifier is selected to operate from 50 MHz to 4 GHz.
 
+The following figure shows all components up to the PC to control the system.
+![all components](https://github.com/OE9NAT/bacharbeit/blob/main/images/hardware_overview_named.jpg)
+Additional a detailed view of the SDR and its near periphery
+![SDR and Periphery](https://github.com/OE9NAT/bacharbeit/blob/main/images/hardware_sdr_microcontroler_named.jpg)
 
 
 # Check
