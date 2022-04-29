@@ -1,6 +1,6 @@
 
 # Setup of hardware with requirements
-![hardware setup](https://github.com/OE9NAT/bacharbeit/blob/main/images/singlefreq2.png)
+![hardware setup](https://github.com/OE9NAT/LimeNQR/blob/main/images/singlefreq2.png)
 * PC with python installed
 * Software Defined Radio used the hardware LimeSDR with frequency range from 100 kHz up to 3,8 GHz
 * Pre-Amplifier is the BGY587B in use. It is designed to operate from a few kHz to to 550 MHz.
@@ -13,7 +13,7 @@
 The following figure shows all components up to the PC to control the system.
 ![all components](https://github.com/OE9NAT/bacharbeit/blob/main/images/hardware_overview_named.jpg)
 Additional a detailed view of the SDR and its near periphery.
-![SDR and Periphery](https://github.com/OE9NAT/bacharbeit/blob/main/images/hardware_sdr_microcontroler_named.jpg)
+![SDR and Periphery](https://github.com/OE9NAT/LimeNQR/blob/main/images/hardware_sdr_microcontroler_named.jpg)
 
 
 # Check
