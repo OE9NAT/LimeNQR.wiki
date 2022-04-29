@@ -9,7 +9,7 @@ Generate and save Parameter for a new sequence
 
 # call sequenc window
 In the folder program the module "win_sequenz.py" contains all necessary classes and function needet to generate the _setting_sequence.cfg_ file. The design initializes the class Window_seq and all default parameters are set. A predfined number of pulses for preconfigured sequences can be selected from like for example a FID sequnce.
-![Sequenc window for an FID sequenc](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_seq_fid.JPG)
+![Sequenc window for an FID sequenc](https://github.com/OE9NAT/LimeNQR/blob/main/images/win_seq_fid.JPG)
 
 # sequenc window
 On calling the sequenc window all parametes for the intended sequenc will be shown in the diagram of the sequenc with all its key paranetes specified.
@@ -73,9 +73,9 @@ This will only be shown if it is inkludet in the sequence.
 * number_phase_level defallt set to 1
 * puls_amplitude defallt set to 1
 
-![Spin_echo_phase_sequnce](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_spin_echo_phase_seq.JPG)
+![Spin_echo_phase_sequnce](https://github.com/OE9NAT/LimeNQR/blob/main/images/win_spin_echo_phase_seq.JPG)
 
 ## hide SDR settings
 For a better overview and to reduce the window size, the option to hide certain frames has been implemented. In the following window the SDR settings can be toggeled with the press of the butten.
-![seq_fid_hide](https://github.com/OE9NAT/bacharbeit/blob/main/images/win_seq_fid_hide.JPG)
+![seq_fid_hide](https://github.com/OE9NAT/LimeNQR/blob/main/images/win_seq_fid_hide.JPG)
 
