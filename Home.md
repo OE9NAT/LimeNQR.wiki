@@ -5,7 +5,7 @@ This documentation describes how to get startet to run the control software for 
 ***
 
 Overview of how the program is structured.
-![Flow Diagram](https://github.com/OE9NAT/bacharbeit/blob/main/images/flow.png)
+![Flow Diagram](https://github.com/OE9NAT/LimeNQR/blob/main/images/flow.png)
 ***
 ## Start guide
 To start the GUI, run start.py file.
