@@ -1,5 +1,5 @@
 The Main window is subdivided in different frames according to the different functional categories. All Frames are dynamically resized depending on the size of the window.
-![main window](https://github.com/OE9NAT/bacharbeit/blob/main/images/main_window_0.png)
+![main window](https://github.com/OE9NAT/LimeNQR/blob/main/images/main_window_0.png)
 ***
 # Measurement Settings
 In this frame the desired frequency band to be scanned and the step size are defined. 
