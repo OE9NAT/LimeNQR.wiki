@@ -3,7 +3,7 @@ Hermann Scharfetter Ao.Univ.-Prof. Dipl.-Ing. Dr. techn. from [TU Graz,  Institu
 
 Main Project is based on:
 - [Pulsed and continuous-wave magnetic resonance spectroscopy using a low-cost software-defined radio](https://aip.scitation.org/doi/10.1063/1.5127746) 
-- [Software Defined Radio based Nuclear Quadrupole Resonance Spectrometer](www.tugraz.at)
+- [Software Defined Radio based Nuclear Quadrupole Resonance Spectrometer](https://online.tugraz.at/tug_online/wbAbs.showThesis?pThesisNr=78551&pOrgNr=37&pPersNr=2248)
 
 Cooperations:
 - [Automatic tuning and matching](https://github.com/jupfi/ATM)
