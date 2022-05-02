@@ -8,6 +8,9 @@ Main Project is based on:
 Cooperations:
 - [Automatic tuning and matching](https://github.com/jupfi/ATM)
 
+Reference projekts
+- [Entwicklung einer FPGA-basierten
+NQR-Konsole](https://www.opendata.uni-halle.de/bitstream/1981185920/12852/1/KamperOliver_Entwicklung_FPGA_basierten_NQR_Konsole.pdf)
 
 
 
